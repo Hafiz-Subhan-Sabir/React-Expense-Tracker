@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Login from "./pages/Login";
 import Layout from "./layout/Layout";
 import Dashboard from "./pages/Dashboard";
+import FilterDashboard from "./pages/FilterDashboard";
 import ProtectedLayout from "./layout/ProtectedLayout";
 import Home from "./pages/Home";
 import About from "./pages/About";
@@ -18,6 +19,7 @@ const App: React.FC = ()=> {
           {/* Protected routes */}
           <Route  element={<ProtectedLayout />}>
             <Route path="/dashb" element={<Dashboard/>}/>
+            <Route path="/filterdashb" element={<FilterDashboard/>}/>
             <Route path="/about" element={<About />}/>
             <Route path="/contact" element={<Contact />}/>
           </Route>

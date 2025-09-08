@@ -7,6 +7,7 @@ const Navbar: React.FC = () => {
   const navigate = useNavigate();
   const handleLog = () => {
     if (user) {
+      localStorage.removeItem("expenses");
       logout();
       navigate("/login", {replace: true});
     } else {
@@ -49,4 +50,5 @@ const Navbar: React.FC = () => {
 };
 
 export default Navbar;
+
 
